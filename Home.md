@@ -6,6 +6,8 @@ Welcome to the redis-replay-aof wiki!
 $ git clone --depth 1 https://github.com/meetbill/redis-replay-aof.git
 $ cd redis-replay-aof/src
 $ make MALLOC=libc
+
+产出的  redis-replay-aof 就是最终想要的
 ```
 
 ## 常见问题
