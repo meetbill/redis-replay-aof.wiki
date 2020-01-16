@@ -1,5 +1,13 @@
 Welcome to the redis-replay-aof wiki!
 
+## 操作手册
+### 编译产出
+```
+$ git clone --depth 1 https://github.com/meetbill/redis-replay-aof.git
+$ cd redis-replay-aof/src
+$ make MALLOC=libc
+```
+
 ## 常见问题
 
 ### 编译时提示没有 jemalloc_defs.h
